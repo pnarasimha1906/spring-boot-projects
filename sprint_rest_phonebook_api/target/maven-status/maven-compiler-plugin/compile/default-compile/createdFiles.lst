@@ -1,0 +1,7 @@
+com\example\demo\entity\PhoneBookData.class
+com\example\demo\jparepository\PhoneBookJpaRepository.class
+com\example\demo\swagger\SwaggerClass.class
+com\example\demo\SprintRestPhonebookApiApplication.class
+com\example\demo\restcontroller\PhoneRest.class
+com\example\demo\service\PhoneBookService.class
+com\example\demo\service\PhoneBookServiceInterface.class
